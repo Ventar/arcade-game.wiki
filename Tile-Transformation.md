@@ -1,2 +1,2 @@
 
-![Class Model](https://github.com/Ventar/arcade-game/blob/main/TileTransformation.drawio.svg)
+![Class Model](https://github.com/Ventar/arcade-game/blob/main/Documentation/Diagramms/ClassModel.drawio.svg)
