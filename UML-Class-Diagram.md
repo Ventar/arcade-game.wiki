@@ -1,2 +1,3 @@
-Welcome to the arcade-game wiki!
 
+
+![Alt text here](ClassModel.drawio.svg)
