@@ -1,3 +1,3 @@
 
 
-![Alt text here](ClassModel.drawio.svg)
+![Alt text here](/ClassModel.drawio.svg)
