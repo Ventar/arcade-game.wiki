@@ -18,6 +18,7 @@ PCL -> PCL: git commit -m "Add new source code"
 PCL -> GH: git push
 PCM -> GH: git pull --rebase
 
-
 @enduml
 ```
+
+![First Steps](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/Ventar/arcade-game/blob/main/Documentation/GitIntro.iuml)
